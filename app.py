@@ -65,7 +65,7 @@ st.markdown("**Yeni nesil aktüeryal risk modelleri** ve **anlık uydu verileri*
 # --- DETAYLI VE ÖRNEKLİ JÜRİ AÇIKLAMASI ---
 with st.expander("ℹ️ Bu Sistem Nasıl Çalışıyor? (Örnek Senaryolu Açıklama)"):
     st.write("""
-    **ParametrixAI**, tarım sigortalarındaki haftalarca süren hantal hasar tespit süreçlerini (eksper atama, tarlaya gitme, rapor bekleme) ortadan kaldıran yeni nesil bir **InsurTech** platformudur.
+    **ParametrixAI**, tarım sigortalarındaki haftalarca süren operasyonel verimliliği düşük hasar tespit süreçlerini (eksper atama, tarlaya gitme, rapor bekleme) ortadan kaldıran yeni nesil bir **InsurTech** platformudur.
 
     📌 **GELENEKSEL SİSTEM (Mevcut Durum):**
     Tarlayı don vurduğunda, çiftçi sigorta şirketini arar. Şirket bir eksper gönderir, eksper gözle hasar tespiti yapar, merkeze rapor yazar. Bu süreç haftalar sürer, şirket için devasa bir **operasyonel maliyet** yaratır ve insan hatasına/suistimale açıktır.
